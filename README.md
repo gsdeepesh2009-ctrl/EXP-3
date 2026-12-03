@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | G S Deepesh | **Reg. No.:** | 26018103 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 03/12/2026 | **Batch / Section:** | 19EE305 |
 
 ---
 
