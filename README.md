@@ -47,7 +47,8 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="771" height="1214" alt="WhatsApp Image 2026-12-03 at 8 16 17 PM" src="https://github.com/user-attachments/assets/47805d29-51ee-4fbd-b1c0-d70682e7e1d0" />
+<img width="1214" height="771" alt="WhatsApp Image 2026-12-03 at 8 25 01 PM" src="https://github.com/user-attachments/assets/5daa18df-898d-457b-b005-53ab4e2f724b" />
+
 
 
 **Figure 1:** Staircase wiring – direct connection
@@ -56,14 +57,15 @@ To control the status of the given lamp by using two-way switches.
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-<img width="620" height="1280" alt="WhatsApp Image 2026-12-03 at 8 18 19 PM" src="https://github.com/user-attachments/assets/287c47d0-9a46-4819-b6e7-f9e6d6d2c84c" />
+<img width="1280" height="620" alt="WhatsApp Image 2026-12-03 at 8 25 20 PM" src="https://github.com/user-attachments/assets/4497d449-70ad-4347-bf9d-90edf8f5a195" />
 
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
-<img width="1040" height="1308" alt="WhatsApp Image 2026-12-03 at 8 18 47 PM" src="https://github.com/user-attachments/assets/96dee053-1790-4a2b-a75b-4f7af88f22ff" />
+<img width="1308" height="1040" alt="WhatsApp Image 2026-12-03 at 8 25 31 PM" src="https://github.com/user-attachments/assets/7f3d68e9-383d-4c23-9434-e4c2cc47110b" />
+
 
 
 **Figure 2:** Staircase wiring – cross connection
@@ -72,7 +74,8 @@ To control the status of the given lamp by using two-way switches.
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
-<img width="625" height="1295" alt="WhatsApp Image 2026-12-03 at 8 19 40 PM" src="https://github.com/user-attachments/assets/d3107625-b9d6-4722-bac6-5d99a971b357" />
+<img width="1295" height="625" alt="WhatsApp Image 2026-12-03 at 8 25 45 PM" src="https://github.com/user-attachments/assets/b16df985-cb5d-4c96-bdba-2bb41da8c7e2" />
+
 
 
 ## SIMULATION USING PROTEUS
